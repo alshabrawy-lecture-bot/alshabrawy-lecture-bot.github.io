@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alshabrawy-lecture-bot.github.io/sitemap.xml
